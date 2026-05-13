@@ -3,6 +3,7 @@ import imgFoto from './assets/imgFoto.png'
 import html_logo from './assets/html_logo.png'
 import css_logo from './assets/css-logo.png'
 import js_logo from './assets/js-logo.png'
+import vite_logo from './assets/vite-logo.png'
 
 document.querySelector('#app').innerHTML = `
 <section id="center">
@@ -21,7 +22,9 @@ document.querySelector('#app').innerHTML = `
   </div>
   <div>
     <h1>Maria Fernanda Rosero</h1>
-    <h3>Técnico en sistemas computacionales</h3>
+    <hr style="width: 45%">
+    <p>Técnico en sistemas computacionales</p>
+    <p>Desarrolladora web</p>
   </div>
 </section>
 
@@ -44,6 +47,7 @@ document.querySelector('#app').innerHTML = `
       
     <div style="text-align: center">
       <img src="${js_logo}" width="150">
+      <img src="${vite_logo}" width="150">
     </div>
   </div>
 
@@ -72,6 +76,17 @@ document.querySelector('#app').innerHTML = `
       </div>
     </form>
   </div>
+</section>
+
+<section>
+  <footer class="footer">
+  <div class="footer-container">
+    <h3>Gracias por visitar mi portafolio</h3>
+    <p class="footer-copy">
+      © 2026 Mi Sitio Web - Todos los derechos reservados
+    </p>
+  </div>
+</footer>
 </section>
 `
 
